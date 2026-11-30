@@ -1,16 +1,29 @@
-## Hi there 👋
+# **Hey, I'm Ira! 👋**
 
-<!--
-**irajain1809-ship-it/irajain1809-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Growing & Building
 
-Here are some ideas to get you started:
+Student • Aspiring Frontend Developer • Curious Mind
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**01 — About Me**
+
+I'm someone who believes in continuous learning, meaningful connections, and becoming a better version of myself every day.
+
+Currently pursuing my MCA Integrated Degree and exploring the world of technology, programming, and creative problem-solving.
+
+I enjoy understanding how things work, meeting new people, sharing ideas, and turning curiosity into skills.
+
+**02 — My Vision**
+
+To become a skilled developer who doesn't just write code but creates meaningful digital experiences.
+
+I want to build things that are useful, accessible, creative, and impactful.
+
+My vision is bigger than a job title. I want to keep learning, explore opportunities, build my own projects, and create a future that makes me proud.
+
+**03 — What I'm Working On**
+
+- 🌐 Exploring Frontend Development
+- 💻 Learning C Programming and Python
+- 🎨 Understanding website design and UI/UX
+- 🧠 Strengthening my problem-solving skills
+- 🚀 Building my foundation in technology
